@@ -11,6 +11,26 @@ import {
 const projects = [
   {
   category: "Valuation",
+  title: "EABL — DCF Valuation",
+  description: "Values EABL at KES304.54 per share against a market price of KES273, implying 11.6% upside as at 30 October 2026. The forecast examines how volume growth, pricing and operating performance across Kenya, Uganda and Tanzania translate into long-term cash flows.",
+  tags: ["DCF", "Financial Modeling", "Valuation"],
+  status: "Research",
+  link: "/EABL_Valuation.xlsx",
+  type: "download",
+}, 
+{
+  category: "Financial Systems",
+  title: "E-Bridge — Financial Statement Extractor",
+  description:
+    "A browser-based tool designed to extract financial statements from PDF reports and convert them into structured, Excel-ready income statements, balance sheets and cash flow statements, while keeping the analyst in control of the process.",
+  tags: ["Financial Analysis", "PDF Extraction", "Excel"],
+  status: "Live",
+  link: "https://e-bridge-azure.vercel.app/",
+  type: "website",
+}, 
+
+{
+  category: "Valuation",
   title: "PayPal — DCF Valuation",
   description:
     "A revenue-driven DCF isolating the mechanical link between rising average transaction value and declining take rate, grounded in PayPal's acquisition history and current strategic position.",
@@ -427,50 +447,72 @@ function App() {
           </div>
         </section>
 
-        {/* ABOUT */}
-        <section
-          id="about"
-          className="border-y border-white/[0.08] bg-[#080808]"
-        >
-          <div className="mx-auto grid max-w-6xl gap-12 px-6 py-28 md:grid-cols-[1fr_1.5fr]">
-            <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-neutral-600">
-                About
-              </p>
+        
+{/* ABOUT */}
+<section
+  id="about"
+  className="border-y border-white/[0.08] bg-[#080808]"
+>
+  <div className="mx-auto grid max-w-6xl gap-12 px-6 py-28 md:grid-cols-[1fr_1.5fr]">
+    <div>
+      <p className="text-xs uppercase tracking-[0.2em] text-neutral-600">
+        About
+      </p>
 
-              <h2 className="mt-3 text-3xl font-semibold tracking-[-0.03em]">
-                Finance, but beyond the spreadsheet.
-              </h2>
-            </div>
+      <h2 className="mt-3 text-3xl font-semibold tracking-[-0.03em]">
+        Finance, but beyond the spreadsheet.
+      </h2>
 
-            <div className="space-y-6 text-sm leading-7 text-neutral-400">
-              <p>
-                I am a Finance and Banking student at Moi University with a
-                strong interest in investment analysis, financial modeling,
-                valuation, and asset management.
-              </p>
+      <div className="mt-8 max-w-[180px]">
+        <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-[#050505]">
+          <img
+            src="/Ernest_pfp_2.jpg"
+            alt="Ernest Ngugi"
+            className="h-full w-full object-cover opacity-"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-[#050505]/20" />
+        </div>
+      </div>
+    </div>
 
-              <p>
-                I build models to understand what actually drives a business:
-                its operating model, financial statements, capital
-                requirements, competitive position, and the assumptions that
-                ultimately determine its value.
-              </p>
+    <div className="space-y-6 text-sm leading-7 text-neutral-300">
+       <p>
+        I am a Finance and Banking graduate from Moi University with
+        a strong interest in investment analysis, financial modeling,
+        valuation, and asset management.
+      </p>
 
-              <p>
-                Alongside financial modeling, I use Excel, VBA, Python and
-                JavaScript to automate repetitive processes and turn financial
-                analysis into usable tools.
-              </p>
+      <p>
+        I am currently a Graduate Trainee in Advisory & Investments
+        at Rock Investment Bank, where I have been gaining practical
+        exposure to financial analysis and investment-related work.
+        I complete the programme on 18 December 2026 and will be
+        available from 21 December 2026.
+      </p>
 
-              <p className="text-neutral-300">
-                I am particularly interested in opportunities where rigorous
-                financial analysis can contribute to better investment and
-                business decisions.
-              </p>
-            </div>
-          </div>
-        </section>
+      <p>
+        I build models to understand what actually drives a business:
+        its operating model, financial statements, capital
+        requirements, competitive position, and the assumptions
+        that ultimately determine its value.
+      </p>
+
+      <p>
+        Alongside financial modeling, I use Excel, VBA, Python and
+        JavaScript to automate repetitive processes and turn
+        financial analysis into usable tools.
+      </p>
+
+      <p className="text-neutral-200">
+        My approach to investing is grounded in understanding
+        businesses, assessing their intrinsic value, and thinking
+        in terms of long-term value creation rather than
+        short-term market movements.
+      </p>
+      </div>
+  </div>
+</section>
+
 
         {/* SKILLS */}
         <section className="mx-auto max-w-6xl px-6 py-28">
